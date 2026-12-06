@@ -1,0 +1,20 @@
+{
+  "name": "aimsim_core",
+  "package": "aimsim_core",
+  "version": "1.0.0",
+  "title": "مكتبة aimsim_core — مكتبة aimsim للغة APL للغة APL",
+  "description": "مكتبة aimsim للغة APL. كلمات عربية للغة APL تلف حزمة aimsim.",
+  "entry": "aimsim_core_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aimsim_core"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aimsim_core"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aimsim_core"
+}
