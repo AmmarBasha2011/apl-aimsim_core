@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة aimsim_core للغة APL
 
 مكتبة aimsim للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `aimsim`.
